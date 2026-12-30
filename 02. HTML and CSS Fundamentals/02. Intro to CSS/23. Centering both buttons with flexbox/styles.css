@@ -40,4 +40,11 @@ Give the div a "btn-wrapper" class.
     padding-right: 16px;
     border-radius: 4px;
     font-size: 14px;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+
+.btn-wrapper {
+    display: flex;
+    justify-content: center;
 }
