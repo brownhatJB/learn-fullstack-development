@@ -14,15 +14,14 @@ body {
     Replace the two margin properties with a 
     single margin shorthand.
     */
-    margin-left: auto;
-    margin-right: auto;
+    margin: 0 auto;
     padding: 20px;
     display: flex;
     justify-content: space-around;
     text-align: center;
-    background: #ddebf8;
+    background: #ffe6a7;
     color: #2b2839;
-    border-bottom: 6px solid #d8cefe;
+    border-bottom: 6px solid #335c67;
 }
 
 .border-blue {
