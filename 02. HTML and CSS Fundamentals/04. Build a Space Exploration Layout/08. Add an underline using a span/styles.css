@@ -17,3 +17,6 @@ body {
 Challenge:
 Add the underline to the title using a <span> and a class.
 */
+.exp {
+    border-bottom: 5px solid white;
+}

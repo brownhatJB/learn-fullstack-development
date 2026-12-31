@@ -11,3 +11,17 @@ body {
     background-size: cover;
 }
 
+.content {
+    display: block;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.btn {
+    padding: 6px 12px;
+    font-weight: bolder;
+    background-color: white;
+    border: none;
+}
